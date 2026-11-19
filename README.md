@@ -19,3 +19,4 @@ lub innych obiektów posiadających zestaw cech umożliwiających ich porównani
 Aplikacja musi realizować poniższe funkcje wykonane w trakcie spotkań projektowych.
 
 
+![Zrzut ekranu](</Volumes/X9 Pro/Projekt systemy obliczen inteligetnych/projekt2/System-rekomendacyjny/Zrzut ekranu 2026-11-5 o 08.57.50.png>)

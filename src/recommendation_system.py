@@ -3,8 +3,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.neighbors import NearestNeighbors
 import pandas as pd
 
-
-
 class RecommendationSystem:
     def __init__(self, path):
         self.df = pd.read_csv(path)
@@ -89,7 +87,7 @@ class RecommendationSystem:
         }
 
 if __name__ == "__main__":
-    system = RecommendationSystem("dataset_steam.csv")
+    system = RecommendationSystem("../dataset/dataset_steam.csv")
     ui_response = system.recommendation_list(search_query="Cyberpunk 2077", algorithm="cosine", top_k=3)
     if ui_response["status"] == "success":
         print(f"Rekomendacje dla: {ui_response['target_game']}")
