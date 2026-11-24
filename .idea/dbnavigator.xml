@@ -5,7 +5,12 @@
     <preferences />
   </component>
   <component name="DBNavigator.Project.DatabaseAssistantManager">
-    <assistants />
+    <assistants>
+      <assistant-state connection-id="1e4f32ef-80a7-4b04-bee5-55b7b045c98e" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
+        <tools />
+        <mcp-servers />
+      </assistant-state>
+    </assistants>
     <selection-state>
       <model-selection />
     </selection-state>
@@ -13,11 +18,11 @@
   <component name="DBNavigator.Project.DatabaseBrowserManager">
     <autoscroll-to-editor value="false" />
     <autoscroll-from-editor value="true" />
-    <show-object-properties value="true" />
+    <show-object-properties value="false" />
     <loaded-nodes />
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
-    <connection id="1e4f32ef-80a7-4b04-bee5-55b7b045c98e" />
+    <connection id="fefcdf89-ad05-483e-8762-d01b81729880" />
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
     <last-used-providers />
@@ -28,16 +33,32 @@
   <component name="DBNavigator.Project.DatasetFilterManager">
     <filter-actions connection-id="1e4f32ef-80a7-4b04-bee5-55b7b045c98e" dataset="testowa.recommendation" active-filter-id="" />
   </component>
+  <component name="DBNavigator.Project.ExecutionManager">
+    <retain-sticky-names value="false" />
+  </component>
+  <component name="DBNavigator.Project.MethodExecutionManager">
+    <method-browser />
+    <execution-history>
+      <group-entries value="true" />
+      <execution-inputs />
+    </execution-history>
+    <execution-variables-cache />
+  </component>
   <component name="DBNavigator.Project.ObjectQuickFilterManager">
     <last-used-operator value="EQUAL" />
     <filters />
   </component>
   <component name="DBNavigator.Project.Settings">
-    <states />
+    <states>
+      <state category="SECRET_STORAGE_MIGRATION">
+        <cleaned value="true" />
+        <migrated value="true" />
+      </state>
+    </states>
     <connections>
-      <connection source-id="" id="1e4f32ef-80a7-4b04-bee5-55b7b045c98e" active="true" signed="true">
+      <connection source-id="" id="fefcdf89-ad05-483e-8762-d01b81729880" active="true" signed="true">
         <database>
-          <name value="Connection" />
+          <name value="steam_data" />
           <description value="" />
           <database-type value="SQLITE" />
           <config-type value="BASIC" />
