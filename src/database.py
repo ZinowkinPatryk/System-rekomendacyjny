@@ -5,15 +5,14 @@ import pandas as pd
 
 
 class Database:
-    ALLOWED_TABLES = {"games", "users", "recommendation"}
+    ALLOWED_TABLES = {"games", "users", "recommendation", "user_profiles"}
 
     def __init__(self, name: str = "testowa", path: str = "../database"):
         self.name = name
         self.path = Path(path)
         self.path.mkdir(parents=True, exist_ok=True)
         self.db_file = self.path / f"{self.name}.db"
-        if not self.db_file.is_file():
-            self.create_db(self.db_file)
+        self.create_db(self.db_file)
 
     @staticmethod
     def create_db(name):
@@ -48,6 +47,16 @@ class Database:
                     FOREIGN KEY (game_id) REFERENCES games(app_id),
                     FOREIGN KEY (steam_id) REFERENCES users(steam_id)
                 )""")
+            cursor.execute("""
+            CREATE TABLE IF NOT EXISTS user_profiles (
+            steam_id INTEGER PRIMARY KEY,
+            liked_games TEXT NOT NULL,
+            avg_hours REAL NOT NULL,
+            total_reviews INTEGER NOT NULL,
+            profile_vector TEXT NOT NULL,
+            FOREIGN KEY (steam_id) REFERENCES users(steam_id))
+            """)
+
 
     def add_data(self, table_name: str, data_row: dict):
         if table_name not in self.ALLOWED_TABLES:

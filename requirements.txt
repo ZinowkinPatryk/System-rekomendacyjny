@@ -4,3 +4,6 @@ scikit-learn==1.9.1
 curl-cffi==0.17.0
 python-dotenv==1.2.4
 tqdm==4.70.1
+
+numpy
+scipy
