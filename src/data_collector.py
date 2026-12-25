@@ -31,6 +31,7 @@ class DataCollector:
             url_steam_spy = "https://steamspy.com/api.php"
             metadata = {
                 "app_id": app_id,
+                "genre": None,
                 "name": None,
                 "platforms": [],
                 "release_date": None,
@@ -62,13 +63,17 @@ class DataCollector:
                         data = game_info.get("data", {})
                         metadata['name'] = data.get("name")
                         platforms_dict = data.get("platforms", {})
+                        genres_list = data.get("genres", [])
+                        metadata["genre"] = ", ".join(
+                            g.get("description", "") for g in genres_list if g.get("description")
+                        )
+                        tqdm.write(f"{metadata['name']} -> {metadata['genre']}")
                         metadata["platforms"] = [plat for plat, supp in platforms_dict.items() if supp]
                         metadata["release_date"] = data.get("release_date", {}).get("date")
                         if data.get("is_free"):
                             metadata["price_pln"] = 0.0
                         elif "price_overview" in data:
                             metadata["price_pln"] = data["price_overview"].get("final", 0) / 100.0
-
                 response_spy = requests.get(url_steam_spy, params=params_spy, headers=headers, timeout=10)
                 if response_spy.status_code == 200:
                     spy_data = response_spy.json()
@@ -176,7 +181,7 @@ class DataCollector:
 
 if __name__ == "__main__":
     print("Data collector started")
-    collector = DataCollector(limit=300)
+    collector = DataCollector(limit=500)
 
     print("DOWLOADING THE GAMES DATA")
     collector.get_games_data()
@@ -186,4 +191,4 @@ if __name__ == "__main__":
 
     print("SAVING DATA")
     collector.save_data(
-        save_path=r"C:\Users\patry\Desktop\projekt_systemy_obliczen_inteligentych\projekt2_system_rekomendacyjny\System-rekomendacyjny\dataset\steam_data")
+        save_path=r"C:\Users\patry\Desktop\projekt_systemy_obliczen_inteligentych\projekt2_system_rekomendacyjny\System-rekomendacyjny\database\final_data_set")

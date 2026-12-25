@@ -1,0 +1,501 @@
+app_id,genre,name,platforms,release_date,price_pln,positive_reviews,negative_reviews,positive_ratio,negative_ratio
+13500,"Akcja, Przygodowe",Prince of Persia: Warrior Within™,['windows'],27 sierpnia 2009,7.98,3319,689,0.8281,0.1719
+22364,Akcja,BRINK: Agents of Change,['windows'],3 sierpnia 2011,12.99,21,3,0.875,0.125
+113020,"Akcja, Przygodowe, Rekreacyjne, Niezależne, Strategie",Monaco: What's Yours Is Mine,"['windows', 'mac', 'linux']",24 kwietnia 2013,10.79,3476,277,0.9262,0.0738
+226560,Przygodowe,Escape Dead Island,['windows'],20 listopada 2014,6.33,767,506,0.6025,0.3975
+249050,"Przygodowe, Niezależne, RPG, Strategie",Dungeon of the ENDLESS™,"['windows', 'mac']",27 października 2014,8.99,8291,1141,0.879,0.121
+250180,Akcja,METAL SLUG 3,['windows'],14 lutego 2014,28.99,6342,669,0.9046,0.0954
+253980,"Akcja, RPG",Enclave,"['windows', 'mac', 'linux']",4 października 2013,22.99,1415,445,0.7608,0.2392
+271850,"Akcja, Symulacje, Strategie",Men of War: Assault Squad 2 - Deluxe Edition upgrade,['windows'],16 maja 2014,4.46,121,62,0.6612,0.3388
+282900,"RPG, Strategie",Hyperdimension Neptunia Re;Birth1,['windows'],29 stycznia 2015,30.59,9569,572,0.9436,0.0564
+19810,,,[],,0.0,51,14,0.7846,0.2154
+15270,Akcja,Cold Fear™,['windows'],13 maja 2008,0.0,1076,208,0.838,0.162
+21130,"Akcja, Przygodowe",LEGO® Harry Potter: Years 1-4,['windows'],25 czerwca 2010,14.1,5558,927,0.8571,0.1429
+22130,Strategie,Hearts of Iron 2 Complete,['windows'],23 stycznia 2009,16.99,514,122,0.8082,0.1918
+29180,"Rekreacyjne, Niezależne",Osmos,"['windows', 'mac', 'linux']",18 sierpnia 2009,10.79,605,94,0.8655,0.1345
+32750,"Akcja, Symulacje",Comanche 4,['windows'],18 czerwca 2009,39.99,265,26,0.9107,0.0893
+241620,"Niezależne, RPG",Inquisitor,['windows'],7 sierpnia 2013,15.63,318,130,0.7098,0.2902
+408520,"Przygodowe, Rekreacyjne, Niezależne",FORM,['windows'],1 czerwca 2017,13.49,872,87,0.9093,0.0907
+244910,"Przygodowe, Niezależne",Homesick,['windows'],28 maja 2015,53.99,991,296,0.77,0.23
+245950,"Akcja, RPG",Borderlands 2: Headhunter 4: Wedding Day Massacre,"['windows', 'mac', 'linux']",11 lutego 2014,12.9,206,55,0.7893,0.2107
+250460,"Rekreacyjne, Niezależne, Symulacje",Bridge Constructor,"['windows', 'mac', 'linux']",16 października 2013,4.59,752,210,0.7817,0.2183
+278890,"Akcja, Niezależne",Angvik,['windows'],24 lutego 2014,6.07,1883,221,0.895,0.105
+305181,"Akcja, Przygodowe",Sniper Elite 3 - Camouflage Weapons Pack,['windows'],27 czerwca 2014,6.29,68,4,0.9444,0.0556
+312200,"Akcja, Przygodowe, Niezależne, RPG",Chasm,"['windows', 'mac', 'linux']",30 lipca 2018,10.79,1104,348,0.7603,0.2397
+321290,Symulacje,Dandelion - Wishes brought to you -,"['windows', 'mac']",29 września 2014,53.99,548,95,0.8523,0.1477
+329640,Akcja,Eradicator,"['windows', 'mac', 'linux']",6 listopada 2014,3.31,77,9,0.8953,0.1047
+367670,Narzędzia użytkowe,Controller Companion,['windows'],4 maja 2015,10.99,2276,251,0.9007,0.0993
+380810,"Przygodowe, Niezależne",Herald: An Interactive Period Drama - Book I & II,"['windows', 'mac', 'linux']",22 lutego 2017,21.99,96,12,0.8889,0.1111
+392330,"Niezależne, Symulacje, Strategie",Take Command - 2nd Manassas,['windows'],28 października 2016,17.99,82,5,0.9425,0.0575
+437000,Akcja,GUILTY GEAR 2 -OVERTURE-,['windows'],31 marca 2016,14.39,335,100,0.7701,0.2299
+445420,"Rekreacyjne, Niezależne, RPG",Aselia the Eternal -The Spirit of Eternity Sword-,['windows'],29 kwietnia 2016,21.59,65,11,0.8553,0.1447
+458790,Przygodowe,The House in Fata Morgana Original Soundtrack,['windows'],13 maja 2016,28.59,16,0,1.0,0.0
+462280,"Niezależne, Symulacje, Strategie",Offworld Trading Company - Soundtrack DLC,"['windows', 'mac']",28 kwietnia 2016,21.24,8,1,0.8889,0.1111
+1872790,"Niezależne, Symulacje, Strategie",Luckitown,"['windows', 'mac']",19 stycznia 2022,8.99,210,38,0.8468,0.1532
+371970,"Akcja, Przygodowe, Niezależne, RPG",Barony,"['windows', 'mac', 'linux']",23 czerwca 2015,36.99,12197,1171,0.9124,0.0876
+222660,"Akcja, Niezależne",Retro/Grade,['windows'],20 marca 2013,35.99,195,33,0.8553,0.1447
+237850,"Akcja, Przygodowe, Rekreacyjne, Niezależne, RPG",Dreamfall Chapters,"['windows', 'mac', 'linux']",21 lipca 2017,28.74,2649,573,0.8222,0.1778
+268220,"Akcja, Niezależne",Meltdown,"['windows', 'mac', 'linux']",5 czerwca 2014,0.0,440,65,0.8713,0.1287
+274270,"Akcja, Przygodowe, Niezależne",NOT A HERO,"['windows', 'mac', 'linux']",8 lipca 2016,18.39,1430,207,0.8735,0.1265
+281450,Strategie,Disciples Sacred Lands Gold,['windows'],7 października 2014,4.59,326,53,0.8602,0.1398
+1259750,"Symulacje, Strategie",Tropico 6 - Spitter,"['windows', 'mac', 'linux']",23 kwietnia 2020,12.59,0,0,0.0,0.0
+296870,"Przygodowe, Rekreacyjne, Niezależne",Dreaming Sarah,"['windows', 'linux']",12 marca 2015,6.59,2123,183,0.9206,0.0794
+330180,"Akcja, Niezależne",Pix the Cat,"['windows', 'mac', 'linux']",29 stycznia 2015,2.54,175,29,0.8578,0.1422
+351920,"Symulacje, Strategie",Crazy Machines 3,['windows'],18 października 2016,3.99,7061,436,0.9418,0.0582
+397210,Rekreacyjne,Kanji Training Game,['windows'],23 września 2015,8.99,56,19,0.7467,0.2533
+402130,Wyścigowe,FlatOut 4: Total Insanity,['windows'],4 kwietnia 2017,20.84,1038,915,0.5315,0.4685
+402710,"Akcja, Przygodowe, Niezależne, RPG",Osiris: New Dawn,['windows'],18 stycznia 2023,0.0,8064,6961,0.5367,0.4633
+410970,Strategie,Master of Orion 1,"['windows', 'mac', 'linux']",25 lutego 2016,21.99,396,48,0.8919,0.1081
+415200,"Wyścigowe, Symulacje, Sportowe, Strategie",Motorsport Manager,"['windows', 'mac', 'linux']",9 listopada 2016,19.8,10605,987,0.9149,0.0851
+410770,"Przygodowe, Rekreacyjne, Symulacje, Strategie",Roads of Rome,['windows'],16 października 2015,10.86,85,14,0.8586,0.1414
+254820,Strategie,Ground Control Anthology,['windows'],8 lipca 2015,3.44,166,29,0.8513,0.1487
+284180,"Akcja, Przygodowe, Niezależne",Magicians & Looters,"['windows', 'linux']",1 lipca 2014,25.28,66,11,0.8571,0.1429
+286380,"Rekreacyjne, Niezależne, Strategie",Strata,"['windows', 'mac', 'linux']",29 maja 2014,28.99,125,11,0.9191,0.0809
+288220,"Niezależne, Symulacje",Backstage Pass,"['windows', 'mac', 'linux']",22 sierpnia 2016,107.99,190,26,0.8796,0.1204
+302690,"Przygodowe, Niezależne",Metal Dead,['windows'],6 października 2014,8.99,344,58,0.8557,0.1443
+320388,"Akcja, Przygodowe",Raid Mode: Album Storage C,['windows'],24 lutego 2015,9.0,8,0,1.0,0.0
+339350,"Niezależne, RPG",Choice of Robots,"['windows', 'mac', 'linux']",19 grudnia 2014,22.39,1816,75,0.9603,0.0397
+342310,"Niezależne, Symulacje, Strategie",RIOT: Civil Unrest,"['windows', 'mac', 'linux']",12 lutego 2019,6.09,1141,510,0.6911,0.3089
+346500,"Akcja, Przygodowe, Niezależne, Wyścigowe",Road Scars: Origins,['windows'],3 kwietnia 2018,2.24,243,67,0.7839,0.2161
+393831,"Akcja, Przygodowe",Magicka 2: Three Cardinals Robe Pack,"['windows', 'mac', 'linux']",15 września 2015,11.49,11,2,0.8462,0.1538
+414870,"Niezależne, Symulacje, Sportowe",Super Mega Baseball 2,['windows'],30 kwietnia 2018,0.0,923,115,0.8892,0.1108
+419990,"RPG, Sportowe, Strategie",Ganbare! Super Strikers,"['windows', 'mac', 'linux']",26 lipca 2018,3.59,73,13,0.8488,0.1512
+434041,"RPG, Strategie",Mordheim: City of the Damned - The Smuggler,['windows'],4 lutego 2016,4.49,22,1,0.9565,0.0435
+446600,"Przygodowe, Rekreacyjne, Niezależne",Magi Trials,['windows'],17 listopada 2016,6.89,88,20,0.8148,0.1852
+451640,"Przygodowe, Rekreacyjne, Niezależne",C14 Dating,"['windows', 'mac', 'linux']",22 kwietnia 2016,20.23,54,4,0.931,0.069
+479010,"Symulacje, Animacja i modelowanie, Projektowanie i ilustrowanie, Edukacyjne, Produkcja gier",Kodon,['windows'],10 grudnia 2023,114.99,245,134,0.6464,0.3536
+494150,"Akcja, Sportowe",The Thrill of the Fight - VR Boxing,['windows'],24 października 2019,36.79,3805,184,0.9539,0.0461
+1198740,"Symulacje, Strategie",Colony Siege,['windows'],7 września 2020,45.99,183,17,0.915,0.085
+35000,"Akcja, Przygodowe",Mini Ninjas,['windows'],14 września 2009,5.39,3351,341,0.9076,0.0924
+37400,"Przygodowe, Niezależne","Time Gentlemen, Please! and Ben There, Dan That! Special Edition  Double Pack",['windows'],25 sierpnia 2009,3.95,400,61,0.8677,0.1323
+39690,RPG,ArcaniA,['windows'],11 października 2010,14.99,1305,983,0.5704,0.4296
+65400,"Niezależne, Strategie",Archon Classic,"['windows', 'mac']",2 listopada 2010,20.24,135,28,0.8282,0.1718
+208805,"Akcja, Przygodowe",Tomb Raider: Pistol Silencer,"['windows', 'mac', 'linux']",,0.0,24,10,0.7059,0.2941
+222420,Akcja,THE KING OF FIGHTERS '98 ULTIMATE MATCH FINAL EDITION,['windows'],16 grudnia 2014,8.09,2373,246,0.9061,0.0939
+274480,"Akcja, Niezależne, RPG",Drox Operative,"['windows', 'mac', 'linux']",18 lutego 2014,22.99,245,31,0.8877,0.1123
+314000,"Rekreacyjne, Free to Play, Niezależne, Symulacje, Sportowe, Strategie",Pool Nation FX Lite,['windows'],7 grudnia 2015,0.0,1909,707,0.7297,0.2703
+326410,"Akcja, Przygodowe, Niezależne, RPG",Windward,"['windows', 'mac', 'linux']",12 maja 2015,17.99,2132,538,0.7985,0.2015
+355920,"Rekreacyjne, Niezależne, Symulacje, Strategie",Pixel Puzzles 2: Space,['windows'],19 lutego 2016,4.59,77,5,0.939,0.061
+406600,"Akcja, Przygodowe",METAL GEAR SOLID V: THE PHANTOM PAIN - Jumpsuit (EVA),['windows'],20 października 2015,3.59,76,11,0.8736,0.1264
+940980,"Przygodowe, Rekreacyjne",Phantasmat: The Dread of Oakville Collector's Edition,['windows'],12 października 2018,32.19,15,1,0.9375,0.0625
+433550,"Akcja, Przygodowe, Niezależne",DARQ: Complete Edition,['windows'],15 sierpnia 2019,10.79,3396,203,0.9436,0.0564
+436550,"Symulacje, Strategie",Homeworld: Deserts of Kharak - Soundtrack,"['windows', 'mac']",20 stycznia 2016,28.99,19,1,0.95,0.05
+438450,"Animacja i modelowanie, Projektowanie i ilustrowanie, Obróbka filmów",3DF Zephyr Lite Steam Edition,['windows'],2 lutego 2016,1099.0,63,3,0.9545,0.0455
+439500,"Akcja, Przygodowe",LEGO® MARVEL's Avengers DLC - The Masters of Evil Pack,['windows'],29 marca 2016,3.29,16,0,1.0,0.0
+910320,"Rekreacyjne, Free to Play, RPG, Symulacje, Strategie",Three Kingdoms 2019 阿达三国志2019 横版,['windows'],18 września 2018,0.0,256,91,0.7378,0.2622
+284750,"Przygodowe, Rekreacyjne",Enigmatis: The Ghosts of Maple Creek,"['windows', 'mac', 'linux']",16 października 2014,6.79,1134,208,0.845,0.155
+298930,"Przygodowe, Niezależne",Darkness Within 1: In Pursuit of Loath Nolder,['windows'],13 listopada 2014,5.54,417,149,0.7367,0.2633
+302350,Przygodowe,Tex Murphy: Under a Killing Moon,"['windows', 'mac', 'linux']",12 czerwca 2014,3.59,130,5,0.963,0.037
+308270,"Symulacje, Strategie",Buzz Aldrin's Space Program Manager,['windows'],31 października 2014,27.79,316,106,0.7488,0.2512
+317030,"Przygodowe, Rekreacyjne",Fatty Bear's Birthday Surprise,"['windows', 'mac', 'linux']",23 października 2014,12.74,129,8,0.9416,0.0584
+325990,Symulacje,Train Simulator: Semmeringbahn - Mürzzuschlag to Gloggnitz Route Add-On,['windows'],11 grudnia 2015,23.99,85,7,0.9239,0.0761
+376980,"Akcja, Niezależne, Strategie","Invisible, Inc. Contingency Plan","['windows', 'mac', 'linux']",12 listopada 2015,4.49,76,7,0.9157,0.0843
+382400,"RPG, Symulacje, Strategie",Dungeons 2 - A Game of Winter,"['windows', 'mac', 'linux']",15 października 2015,7.24,54,29,0.6506,0.3494
+388290,"Akcja, Przygodowe",Just Cause™ 3 - Combat Buggy,['windows'],1 grudnia 2015,4.34,35,38,0.4795,0.5205
+402260,"Przygodowe, Niezależne",Dead Secret,"['windows', 'mac']",28 marca 2016,53.99,395,92,0.8111,0.1889
+429300,"Rekreacyjne, Niezależne, Symulacje, Free to Play",Sepia Tears,"['windows', 'mac', 'linux']",8 stycznia 2016,0.0,894,124,0.8782,0.1218
+435300,"Przygodowe, Rekreacyjne, Niezależne",We Know the Devil,"['windows', 'mac']",15 lutego 2016,7.64,1005,65,0.9393,0.0607
+450500,"Akcja, Niezależne",Ace of Seafood,['windows'],8 kwietnia 2016,13.19,482,46,0.9129,0.0871
+466546,"Akcja, Przygodowe",The Phantom Limb Level Pack,['windows'],15 listopada 2016,2.74,16,11,0.5926,0.4074
+558240,"Niezależne, Symulacje",Euro Truck Simulator 2 - Dragon Truck Design Pack,"['windows', 'mac', 'linux']",1 lutego 2017,3.99,0,0,0.0,0.0
+563190,"Akcja, Przygodowe, Niezależne",de Blob 2,['windows'],22 czerwca 2017,19.99,181,16,0.9188,0.0812
+574310,"Przygodowe, Niezależne",The Mooseman,"['windows', 'mac', 'linux']",17 lutego 2017,7.39,913,106,0.896,0.104
+929103,"Akcja, Symulacje",ACE COMBAT™7: SKIES UNKNOWN - F-4E Phantom II + 3 Skins,['windows'],4 marca 2019,4.99,9,0,1.0,0.0
+939060,"Rekreacyjne, Niezależne, Symulacje",Farm Together - Supporters Pack,"['windows', 'mac', 'linux']",11 października 2018,3.14,39,4,0.907,0.093
+520720,"Przygodowe, Rekreacyjne, Niezależne, Free to Play",Dear Esther: Landmark Edition,"['windows', 'mac']",14 lutego 2017,7.19,1985,526,0.7905,0.2095
+527420,"Przygodowe, Rekreacyjne",Demon Hunter 3: Revelation,"['windows', 'mac', 'linux']",1 grudnia 2016,6.79,186,23,0.89,0.11
+529590,"Przygodowe, Rekreacyjne, Niezależne","Please, Don't Touch Anything 3D","['windows', 'mac']",7 grudnia 2016,22.99,1134,248,0.8205,0.1795
+545600,"Niezależne, RPG, Strategie",Vigilantes,"['windows', 'mac', 'linux']",3 października 2018,16.19,222,55,0.8014,0.1986
+555530,Symulacje,A-10C: Advanced Aircraft Training Qualification Campaign,['windows'],23 lutego 2017,17.99,4,1,0.8,0.2
+555580,"Akcja, Przygodowe, Rekreacyjne, Niezależne",The Legend of Dark Witch 2 （魔神少女エピソード２）,['windows'],20 stycznia 2017,9.19,78,7,0.9176,0.0824
+610070,"Akcja, Przygodowe, Niezależne",Rain World - Soundtrack,"['windows', 'mac', 'linux']",27 marca 2017,13.49,4,3,0.5714,0.4286
+657280,"Obróbka dźwięku, Narzędzia użytkowe, Wczesny dostęp",Rytmik Studio,"['windows', 'mac']",15 listopada 2017,34.74,290,50,0.8529,0.1471
+727980,Akcja,Injustice™ 2 - Black Manta,['windows'],14 listopada 2017,8.4,9,1,0.9,0.1
+739210,,,[],,0.0,66,6,0.9167,0.0833
+765410,"Akcja, Niezależne",Bean Battles,"['windows', 'mac', 'linux']",22 sierpnia 2018,2.24,6415,381,0.9439,0.0561
+765770,"Przygodowe, Rekreacyjne, Niezależne",Forest Legends: The Call of Love Collector's Edition,['windows'],20 grudnia 2017,10.79,41,9,0.82,0.18
+769750,"Wyścigowe, Sportowe",Gravel Ice and Fire,['windows'],28 marca 2018,4.5,4,1,0.8,0.2
+829960,"Akcja, Free to Play, MMO, Symulacje, Strategie",MechWarrior Online™ Solaris 7 Hero Pack,['windows'],17 kwietnia 2018,55.59,20,2,0.9091,0.0909
+864610,"Akcja, Niezależne",Magic Realm: Online,['windows'],22 listopada 2019,46.99,30,10,0.75,0.25
+884420,"Przygodowe, Niezależne, RPG",The Last Wizard,"['windows', 'mac', 'linux']",3 sierpnia 2018,18.15,19,5,0.7917,0.2083
+412790,"Akcja, Przygodowe",Adventure Time: Magic Man's Head Games,['windows'],5 kwietnia 2016,0.0,176,57,0.7554,0.2446
+367120,"Rekreacyjne, Symulacje",Seduce Me the Otome,"['windows', 'mac', 'linux']",4 czerwca 2015,0.0,1898,279,0.8718,0.1282
+395620,"Akcja, Przygodowe, Niezależne, RPG",Ittle Dew 2+,"['windows', 'mac', 'linux']",15 listopada 2016,91.99,276,36,0.8846,0.1154
+401628,"Akcja, Przygodowe",Batman™: Arkham Knight - GCPD Lockdown,['windows'],28 października 2015,3.59,57,25,0.6951,0.3049
+457570,"Akcja, Przygodowe, Rekreacyjne, Niezależne",Camp Sunshine,"['windows', 'mac']",27 października 2016,31.99,216,21,0.9114,0.0886
+467760,"Akcja, Rekreacyjne, Strategie",Trapper's Delight,"['windows', 'mac']",6 marca 2018,28.99,234,15,0.9398,0.0602
+480520,Akcja,Street Fighter V - Capcom Pro Tour 2016 Pack,['windows'],24 października 2017,45.0,18,3,0.8571,0.1429
+522120,"Akcja, Przygodowe, Niezależne",RWBY: Grimm Eclipse - JNPR,"['windows', 'mac']",13 października 2016,4.49,183,8,0.9581,0.0419
+358141,Akcja,Halloween + Debut Costume Set,['windows'],30 marca 2015,232.99,36,3,0.9231,0.0769
+542770,"Rekreacyjne, Niezależne, Symulacje, Strategie",Castle Must Be Mine,['windows'],13 lipca 2018,57.99,206,21,0.9075,0.0925
+581270,"Przygodowe, Rekreacyjne, Niezależne",Old Man's Journey,"['windows', 'mac']",17 maja 2017,7.42,2515,374,0.8705,0.1295
+583270,Niezależne,Cosmic Express,"['windows', 'mac', 'linux']",16 marca 2017,20.39,436,45,0.9064,0.0936
+589530,Przygodowe,Hakuoki: Kyoto Winds,['windows'],24 sierpnia 2017,29.89,1837,142,0.9282,0.0718
+620220,"Akcja, Przygodowe, Niezależne, RPG",Catmaze,"['windows', 'mac', 'linux']",24 maja 2018,7.81,479,96,0.833,0.167
+622680,"Akcja, Przygodowe, Niezależne",Mayhem in Single Valley,['windows'],20 maja 2021,13.59,153,26,0.8547,0.1453
+640900,"Akcja, Niezależne",King Arthur's Gold: Flags of the World Heads Pack,"['windows', 'linux']",13 czerwca 2017,2.49,23,1,0.9583,0.0417
+654220,"Rekreacyjne, Niezależne, Strategie",Flash Point: Fire Rescue,"['windows', 'mac', 'linux']",29 marca 2018,35.99,117,29,0.8014,0.1986
+684450,"Symulacje, Strategie",Surviving the Aftermath,['windows'],16 listopada 2021,34.74,2292,883,0.7219,0.2781
+686710,"Akcja, Przygodowe, Niezależne",Shantae: Friends to the End,['windows'],12 grudnia 2017,14.49,33,34,0.4925,0.5075
+696370,"Akcja, Przygodowe, Rekreacyjne, Niezależne, MMO, RPG, Symulacje, Free to Play",BROKE PROTOCOL,['windows'],26 czerwca 2024,0.0,2409,831,0.7435,0.2565
+416420,"Akcja, Przygodowe",NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 - Shikamaru's Tale Extra Scenario Pack,['windows'],14 marca 2016,19.99,53,13,0.803,0.197
+460120,"RPG, Strategie",Megadimension Neptunia VII,['windows'],5 lipca 2016,32.19,2586,158,0.9424,0.0576
+460430,"Przygodowe, Niezależne, RPG",The Letter - Horror Visual Novel,"['windows', 'mac', 'linux']",24 lipca 2017,14.99,1132,181,0.8621,0.1379
+491492,Symulacje,FSX Steam Edition: McDonnell Douglas A-4 Skyhawk™ Add-On,['windows'],6 września 2016,16.44,6,1,0.8571,0.1429
+498310,"RPG, Animacja i modelowanie, Projektowanie i ilustrowanie, Produkcja gier",RPG in a Box,"['windows', 'mac', 'linux']",10 maja 2022,18.87,407,30,0.9314,0.0686
+537770,"Akcja, Przygodowe",Gal*Gun: Double Peace - 'Pheromone Z' Item,['windows'],20 października 2016,384.99,7,2,0.7778,0.2222
+550400,"Przygodowe, Rekreacyjne, Niezależne, Strategie",Delicious - Emily's Hopes and Fears,"['windows', 'mac']",2 stycznia 2017,73.59,77,8,0.9059,0.0941
+568040,"Akcja, Niezależne",Macbat 64,['windows'],17 marca 2017,3.59,440,39,0.9186,0.0814
+584096,Przygodowe,Little Nightmares The Hideaway DLC,['windows'],9 listopada 2017,4.49,67,27,0.7128,0.2872
+588730,"Przygodowe, Rekreacyjne, Niezależne",Majotori,"['windows', 'mac', 'linux']",28 marca 2017,3.82,1835,61,0.9678,0.0322
+292050,"Akcja, Niezależne, RPG","Valkyrie Hat (or ""Buy Us Coffee"") DLC for Secrets of Grindea",['windows'],13 lipca 2015,17.99,39,0,1.0,0.0
+623280,"Akcja, RPG",Dungeons & Dragons: Dark Alliance,['windows'],21 czerwca 2021,0.0,2323,2385,0.4934,0.5066
+673130,"Akcja, Przygodowe, Niezależne",AMID EVIL,['windows'],20 czerwca 2019,23.99,6256,436,0.9348,0.0652
+699180,"Rekreacyjne, Niezależne",Human-powered spacecraft,['windows'],3 maja 2018,2.24,835,54,0.9393,0.0607
+711681,"Symulacje, Strategie",Dungeons 3 - Lord of the Kings,"['windows', 'mac', 'linux']",20 kwietnia 2018,8.09,29,10,0.7436,0.2564
+732400,"Akcja, Przygodowe, Niezależne",PlataGO! Super Platform Game Maker,['windows'],13 czerwca 2019,21.24,70,28,0.7143,0.2857
+755790,"Akcja, Free to Play, MMO",Ring of Elysium,['windows'],24 czerwca 2019,0.0,74345,25492,0.7447,0.2553
+758580,"Przygodowe, Rekreacyjne",Grim Tales: The Wishes Collector's Edition,['windows'],4 grudnia 2017,32.19,26,9,0.7429,0.2571
+758980,"Rekreacyjne, Niezależne, MMO, Symulacje, Free to Play",Poker Legends: Texas Hold'em Poker Tournaments,"['windows', 'mac']",4 kwietnia 2018,0.0,583,188,0.7562,0.2438
+316447,Akcja,DW8XLCE - UNIQUE WEAPON PACK,['windows'],6 sierpnia 2014,8.99,5,0,1.0,0.0
+319017,"RPG, Strategie",Hyperdimension Neptunia Re;Birth1 Additional Content1,['windows'],21 stycznia 2015,3.14,20,0,1.0,0.0
+528050,"Akcja, RPG",Tales of Berseria™ - Summer Holiday Costume Pack,['windows'],31 stycznia 2017,43.99,27,0,1.0,0.0
+566530,"Akcja, Rekreacyjne, Niezależne",Mass Exodus Redux,['windows'],4 maja 2017,31.99,203,78,0.7224,0.2776
+567340,"Przygodowe, Rekreacyjne, Niezależne, RPG, Strategie",The Deal,['windows'],17 lutego 2017,4.13,68,9,0.8831,0.1169
+570770,RPG,古剑奇谭二(GuJian2),['windows'],7 września 2017,23.19,2107,654,0.7631,0.2369
+573320,"Przygodowe, Niezależne, RPG",Underhero,"['windows', 'mac', 'linux']",19 września 2018,5.65,638,59,0.9154,0.0846
+580640,"Akcja, Niezależne, RPG, Strategie, Wczesny dostęp",End State,['windows'],1 grudnia 2022,73.59,92,45,0.6715,0.3285
+599610,"Przygodowe, Niezależne",Lost Words: Beyond the Page,['windows'],6 kwietnia 2021,24.29,606,33,0.9484,0.0516
+603330,"Akcja, Niezależne, RPG, Strategie",Blasted Road Terror,['windows'],18 kwietnia 2018,5.8,64,16,0.8,0.2
+605990,"Przygodowe, Rekreacyjne, Niezależne, Symulacje",Heart's Medicine - Hospital Heat,"['windows', 'mac']",23 maja 2017,73.59,312,15,0.9541,0.0459
+358370,Akcja,Terminal Velocity: Legacy,"['windows', 'mac']",5 maja 2014,0.0,66,8,0.8919,0.1081
+665270,"Akcja, Niezależne",弹幕音乐绘 ～风雷幻奏曲～ / Barrage Musical  ~A Fantasy of Tempest~,['windows'],7 października 2017,8.99,313,16,0.9514,0.0486
+672630,"Niezależne, Symulacje, Strategie",Academia : School Simulator,"['windows', 'mac']",28 stycznia 2021,22.99,2435,560,0.813,0.187
+716710,"Akcja, Niezależne",東方憑依華　～ Antinomy of Common Flowers.,['windows'],5 stycznia 2018,89.99,1620,149,0.9158,0.0842
+727910,"Przygodowe, Rekreacyjne, Niezależne, Symulacje",Titanic: The Experience,['windows'],30 października 2017,14.49,172,128,0.5733,0.4267
+728300,Symulacje,F-15C: The Georgian War Campaign,['windows'],12 stycznia 2018,28.79,8,3,0.7273,0.2727
+734740,"Niezależne, Strategie",100% Orange Juice - Core Voice Pack 1,['windows'],26 października 2017,0.0,59,3,0.9516,0.0484
+746820,"Akcja, Niezależne, RPG",Tempest - Jade Sea,"['windows', 'mac']",15 lutego 2018,10.34,19,8,0.7037,0.2963
+779280,"Akcja, Przygodowe, Niezależne, RPG","The Disappearing of Gensokyo: Sakuya, Koishi, Suika Character Pack",['windows'],12 stycznia 2018,5.49,81,1,0.9878,0.0122
+815450,"Rekreacyjne, Niezależne",Cardinal Cross,"['windows', 'mac', 'linux']",9 lipca 2018,43.99,167,10,0.9435,0.0565
+448240,"Akcja, Rekreacyjne, Niezależne, Symulacje",Hybrids Arena,['windows'],29 sierpnia 2016,0.0,185,165,0.5286,0.4714
+453400,"Akcja, Niezależne, Strategie",Squad - Original Soundtrack Vol. 1 & 2,"['windows', 'mac', 'linux']",29 kwietnia 2016,12.74,78,3,0.963,0.037
+453990,"Akcja, Niezależne",Mibibli's Quest,"['windows', 'mac']",4 sierpnia 2016,3.29,96,5,0.9505,0.0495
+463720,"Rekreacyjne, Niezależne, Symulacje",Goat Simulator: Waste of Space,"['windows', 'mac', 'linux']",26 maja 2016,3.67,266,40,0.8693,0.1307
+465720,"Przygodowe, Rekreacyjne",Demon Hunter 2: New Chapter,"['windows', 'mac', 'linux']",21 lipca 2016,13.59,135,46,0.7459,0.2541
+470210,"Akcja, Przygodowe, Niezależne",Rocketbirds 2 Evolution,['windows'],26 stycznia 2017,8.99,266,81,0.7666,0.2334
+493080,"Niezależne, RPG, Strategie",Card Quest,"['windows', 'mac']",7 listopada 2017,17.99,292,43,0.8716,0.1284
+497780,"Przygodowe, Niezależne",Recursed,"['windows', 'mac', 'linux']",30 września 2016,9.24,620,20,0.9688,0.0312
+525480,RPG,.hack//G.U. Last Recode,['windows'],3 listopada 2017,15.99,3098,440,0.8756,0.1244
+530595,"Akcja, Przygodowe",Defense Coin & Madhouse Mode Unlock,['windows'],11 grudnia 2017,9.0,6,0,1.0,0.0
+544390,"Przygodowe, Niezależne, Symulacje, Strategie",NITE Team 4 - Military Hacking Division,"['windows', 'mac']",26 lutego 2019,91.99,923,100,0.9022,0.0978
+554820,Obróbka filmów,VideoPad Video Editor,"['windows', 'mac']",19 grudnia 2016,251.99,55,24,0.6962,0.3038
+359496,Akcja,Lady & Trish Costumes,['windows'],23 czerwca 2015,12.59,37,5,0.881,0.119
+6880,Akcja,Just Cause,['windows'],15 marca 2007,3.56,3054,1543,0.6643,0.3357
+566540,"RPG, Strategie",Labyrinth of Refrain: Coven of Dusk,['windows'],18 września 2018,69.59,1053,272,0.7947,0.2053
+582500,"Akcja, Przygodowe, Niezależne, Free to Play",We Were Here,"['windows', 'mac']",3 lutego 2017,0.0,30142,3712,0.8904,0.1096
+708760,"Rekreacyjne, Niezależne, Symulacje, Sportowe, Strategie",Social Club VR : Casino Nights,['windows'],21 czerwca 2018,71.99,36,11,0.766,0.234
+720750,Akcja,LEGO® Marvel Super Heroes 2 - Marvel's Black Panther Movie Character and Level Pack,['windows'],13 lutego 2018,3.75,7,4,0.6364,0.3636
+756440,,,[],,0.0,163,21,0.8859,0.1141
+758480,"Przygodowe, Rekreacyjne, Niezależne, Symulacje",Ukrainian ball in search of gas,['windows'],8 grudnia 2017,2.24,562,30,0.9493,0.0507
+826540,"Akcja, Niezależne",Audio Trip,['windows'],19 grudnia 2022,21.59,255,26,0.9075,0.0925
+575940,"Niezależne, RPG",The Tenth Line,"['windows', 'mac']",17 marca 2017,7.39,113,22,0.837,0.163
+589860,"Przygodowe, Rekreacyjne, Niezależne",SoulSet,"['windows', 'mac', 'linux']",7 lutego 2017,5.99,130,16,0.8904,0.1096
+604240,"Akcja, Niezależne",Shotgun Farmers,"['windows', 'mac', 'linux']",8 marca 2019,18.39,8429,619,0.9316,0.0684
+605920,"Akcja, Niezależne, Wyścigowe, Symulacje",VOLTED,['windows'],10 lipca 2018,7.19,129,22,0.8543,0.1457
+613230,"Przygodowe, RPG, Strategie",Planescape: Torment: Enhanced Edition Official Soundtrack,"['windows', 'mac', 'linux']",11 kwietnia 2017,13.79,1,2,0.3333,0.6667
+617160,"Przygodowe, Niezależne",Home Sweet Home,['windows'],26 września 2017,72.99,2757,377,0.8797,0.1203
+645500,"Rekreacyjne, Niezależne, Symulacje",Cat Sorter VR,['windows'],29 sierpnia 2017,0.0,28,6,0.8235,0.1765
+684050,Rekreacyjne,Achievement Idler: Black,['windows'],13 kwietnia 2018,3.59,449,89,0.8346,0.1654
+704300,"Rekreacyjne, Niezależne, Symulacje",Bartender VR Simulator,['windows'],9 lutego 2018,71.99,94,74,0.5595,0.4405
+736580,Narzędzia użytkowe,CPUCores :: Network Monitor Lite,['windows'],26 października 2018,17.99,7,1,0.875,0.125
+744680,RPG,Neverwinter Nights: Heroes of Neverwinter,"['windows', 'mac', 'linux']",27 marca 2018,4.04,0,3,0.0,1.0
+749840,"Przygodowe, Rekreacyjne, Niezależne",The Boogie Man,['windows'],12 lutego 2018,5.49,243,51,0.8265,0.1735
+786990,"Rekreacyjne, Niezależne, Strategie",SpellKeeper,"['windows', 'mac']",3 kwietnia 2018,4.49,36,4,0.9,0.1
+801980,"Akcja, Przygodowe, RPG",Kingdom Come: Deliverance – Artbook,['windows'],14 lutego 2018,16.86,48,2,0.96,0.04
+2277010,,Postmouse Soundtrack,"['windows', 'mac', 'linux']",30 stycznia 2023,0.0,0,0,0.0,0.0
+803600,"RPG, Strategie",Disgaea 5 Complete,['windows'],22 października 2018,92.49,2720,377,0.8783,0.1217
+824720,Symulacje,Pure Rock Crawling,['windows'],28 października 2024,33.99,1085,208,0.8391,0.1609
+834760,"Akcja, Niezależne",Robot Wants It All,"['windows', 'linux']",4 kwietnia 2019,22.99,158,21,0.8827,0.1173
+850450,"Przygodowe, Rekreacyjne, Niezależne",Escape First,['windows'],10 maja 2018,13.75,249,134,0.6501,0.3499
+1600150,,Tiny Bunny: Full Soundtrack,"['windows', 'mac', 'linux']",23 kwietnia 2021,12.59,0,0,0.0,0.0
+1568680,"Akcja, Rekreacyjne, Wyścigowe, Sportowe",DJMAX RESPECT V - Portable 3 PACK,['windows'],18 kwietnia 2021,14.39,0,0,0.0,0.0
+55100,Akcja,Homefront,['windows'],14 marca 2011,8.44,2828,1418,0.666,0.334
+208292,Symulacje,Train Simulator: Southern Pacific Cab Forward Loco Add-On,['windows'],23 sierpnia 2012,26.99,8,3,0.7273,0.2727
+221910,"Przygodowe, Niezależne",The Stanley Parable,"['windows', 'mac', 'linux']",17 października 2013,14.12,37329,3063,0.9242,0.0758
+222573,,Train Simulator: Western Pacific GP20 High Nose Loco Add-On,['windows'],28 kwietnia 2016,35.99,0,0,0.0,0.0
+260690,Przygodowe,Dark Fall: The Journal,['windows'],3 grudnia 2013,4.99,203,56,0.7838,0.2162
+267780,"Niezależne, RPG, Strategie",Talisman - The Highland Expansion,"['windows', 'mac']",6 marca 2015,11.49,9,1,0.9,0.1
+287900,Symulacje,Pro Pinball Ultra,"['windows', 'mac', 'linux']",21 lipca 2016,26.99,237,53,0.8172,0.1828
+292800,"Przygodowe, Rekreacyjne",Pajama Sam 3: You Are What You Eat From Your Head To Your Feet,"['windows', 'mac', 'linux']",15 maja 2014,15.29,361,9,0.9757,0.0243
+296470,"Niezależne, Symulacje, Sportowe",Mount Your Friends,['windows'],29 lipca 2014,8.04,4873,252,0.9508,0.0492
+343370,"Niezależne, RPG",SLAMMED!,"['windows', 'mac', 'linux']",30 stycznia 2015,22.39,98,7,0.9333,0.0667
+350640,"Akcja, Przygodowe",Sherlock Holmes: The Devil's Daughter,['windows'],10 czerwca 2016,12.9,9730,2391,0.8027,0.1973
+353850,"Akcja, Niezależne, Strategie",Reassembly Soundtrack,"['windows', 'mac', 'linux']",2 marca 2015,6.29,7,0,1.0,0.0
+358190,Akcja,Blake Stone: Aliens of Gold,"['windows', 'mac']",5 maja 2015,3.14,122,14,0.8971,0.1029
+358220,"Akcja, Przygodowe",Mystic Towers,"['windows', 'mac']",5 maja 2014,3.05,24,8,0.75,0.25
+929480,Akcja,Hatsune Miku VR - 5 songs pack 1,['windows'],2 października 2018,38.49,9,0,1.0,0.0
+319810,"Akcja, Przygodowe",RER2 Episode Two: Contemplation,['windows'],3 marca 2015,13.49,108,16,0.871,0.129
+360650,"Rekreacyjne, Strategie",12 Labours of Hercules III: Girl Power,"['windows', 'mac', 'linux']",7 sierpnia 2015,3.07,699,101,0.8738,0.1263
+365380,"Niezależne, RPG, Strategie",Battle Brothers - Soundtrack,"['windows', 'mac', 'linux']",24 marca 2017,17.99,12,1,0.9231,0.0769
+215100,,,[],,0.0,1737,733,0.7032,0.2968
+6040,Przygodowe,The Dig®,"['windows', 'mac']",8 lipca 2009,9.62,1079,89,0.9238,0.0762
+3920,RPG,Sid Meier's Pirates!,['windows'],11 lipca 2005,10.72,5936,323,0.9484,0.0516
+15920,Rekreacyjne,Luxor 2,['windows'],10 czerwca 2008,8.99,25,26,0.4902,0.5098
+25010,Akcja,Lugaru HD,"['windows', 'mac', 'linux']",8 października 2010,9.19,300,60,0.8333,0.1667
+31900,Przygodowe,Nancy Drew®: The Creature of Kapu Cave,['windows'],17 lipca 2009,27.59,132,48,0.7333,0.2667
+31220,"Akcja, Przygodowe",Sam & Max 301: The Penal Zone,['windows'],,0.0,468,51,0.9017,0.0983
+206690,"Rekreacyjne, Niezależne, Strategie",iBomber Defense Pacific,"['windows', 'mac', 'linux']",1 marca 2012,27.5,133,22,0.8581,0.1419
+213350,Akcja,MDK2 HD,['windows'],30 lipca 2012,114.99,97,51,0.6554,0.3446
+65270,Symulacje,Demolition Company Gold Edition,['windows'],4 sierpnia 2011,0.0,307,41,0.8822,0.1178
+224960,"Akcja, Przygodowe",Tomb Raider I (1996),['windows'],28 listopada 2012,15.45,3481,570,0.8593,0.1407
+65600,RPG,Gothic 3: Forsaken Gods Enhanced Edition,['windows'],22 marca 2011,11.49,468,551,0.4593,0.5407
+33180,"Akcja, Niezależne, RPG",Zombie Shooter 2,['windows'],18 listopada 2009,21.24,448,108,0.8058,0.1942
+246300,"Akcja, Przygodowe, Niezależne, Symulacje, Wczesny dostęp",Paranormal,"['windows', 'mac']",12 września 2013,35.99,215,162,0.5703,0.4297
+914890,"Przygodowe, Niezależne",Nine Noir Lives,"['windows', 'mac', 'linux']",7 września 2022,10.79,105,13,0.8898,0.1102
+920567,Akcja,Resident Evil 2 - Original Ver. Soundtrack Swap,['windows'],24 stycznia 2019,9.37,195,20,0.907,0.093
+971690,"Akcja, Rekreacyjne, Niezależne",Cake Bash,['windows'],14 października 2020,7.19,483,79,0.8594,0.1406
+984470,"Niezależne, Symulacje",Big Dipper,"['windows', 'mac', 'linux']",7 stycznia 2019,3.59,142,10,0.9342,0.0658
+998790,"Rekreacyjne, Niezależne",Piczle Lines DX+α,['windows'],21 marca 2019,3.59,50,11,0.8197,0.1803
+1016770,"Przygodowe, Niezależne, RPG, Symulacje, Strategie",Interrogation: You will be deceived,"['windows', 'mac', 'linux']",5 grudnia 2019,4.69,250,72,0.7764,0.2236
+1046230,"Niezależne, Symulacje, Sportowe",Soccer Player Simulator,['windows'],27 marca 2019,2.24,181,37,0.8303,0.1697
+1054340,"Rekreacyjne, Niezależne, Symulacje, Free to Play, Wczesny dostęp",Logic World,"['windows', 'mac', 'linux']",22 października 2021,77.05,329,19,0.9454,0.0546
+1072480,"Akcja, Przygodowe, Rekreacyjne, MMO, Symulacje, Sportowe, Strategie",The Fisherman - Fishing Planet,['windows'],17 października 2019,107.99,615,363,0.6288,0.3712
+1087760,"Akcja, Przygodowe",The Gunk,['windows'],29 kwietnia 2022,7.9,4283,651,0.8681,0.1319
+1096410,Niezależne,Vampire: The Masquerade - Coteries of New York,"['windows', 'mac', 'linux']",11 grudnia 2019,10.79,1719,579,0.748,0.252
+1101930,"Przygodowe, Niezależne",Monsters of Little Haven,['windows'],9 lipca 2019,4.59,299,43,0.8743,0.1257
+1109050,"Akcja, Przygodowe, RPG",Tales of ARISE - Pre-Order Bonus Pack,['windows'],27 stycznia 2022,11.99,0,0,0.0,0.0
+1796170,"Przygodowe, Niezależne, Symulacje",Bunny e-Shop  The Art of the Game,"['windows', 'mac', 'linux']",16 grudnia 2021,10.38,0,0,0.0,0.0
+793450,"Przygodowe, Niezależne, RPG",Desecration of Wings,['windows'],16 marca 2018,26.99,63,5,0.9265,0.0735
+815150,"Rekreacyjne, Niezależne, RPG",Knight Bewitched,"['windows', 'mac']",18 kwietnia 2018,9.19,142,13,0.9161,0.0839
+843430,"Akcja, Rekreacyjne, Niezależne",Righty Tighty XL,"['windows', 'mac', 'linux']",14 maja 2018,2.46,157,11,0.9345,0.0655
+846800,"Akcja, Rekreacyjne, Niezależne",Diner Bros,['windows'],6 lipca 2018,19.79,745,74,0.9096,0.0904
+961490,Akcja,Travis Strikes Again: No More Heroes Complete Edition,['windows'],17 października 2019,142.99,413,93,0.8162,0.1838
+382210,"Sportowe, Strategie",Blood Bowl 2 - Lizardmen,"['windows', 'mac']",3 listopada 2015,0.0,32,9,0.7805,0.2195
+848500,Akcja,Sniper Strike: Special Ops,['windows'],27 lipca 2018,0.0,237,151,0.6108,0.3892
+853480,"Niezależne, Symulacje",Pestis,['windows'],10 maja 2018,11.49,67,21,0.7614,0.2386
+891170,Akcja,The Witch & The 66 Mushrooms,['windows'],7 listopada 2020,15.99,161,26,0.861,0.139
+917150,"RPG, Symulacje, Strategie",Godhood,['windows'],11 sierpnia 2020,21.59,687,288,0.7046,0.2954
+917190,"Akcja, Niezależne",TerraTech - Official Soundtrack,"['windows', 'mac', 'linux']",10 sierpnia 2018,8.99,2,0,1.0,0.0
+929100,"Akcja, Symulacje",ACE COMBAT™7: SKIES UNKNOWN - Unexpected Visitor,['windows'],24 września 2019,8.49,0,0,0.0,0.0
+931000,"Akcja, Przygodowe, Niezależne","URUZ ""Return of The Er Kishi""",['windows'],2 października 2020,11.49,422,126,0.7701,0.2299
+976920,"Przygodowe, Rekreacyjne, Niezależne",Dance of Death: Du Lac & Fey,['windows'],5 kwietnia 2019,68.99,111,31,0.7817,0.2183
+987270,"RPG, Strategie",Hyperdimension Neptunia Re;Birth3 Let's Get Nepucated,['windows'],27 grudnia 2018,4.49,31,4,0.8857,0.1143
+992050,"Rekreacyjne, Niezależne",Oik 5,['windows'],24 stycznia 2019,3.27,142,18,0.8875,0.1125
+1011900,"Przygodowe, Niezależne, RPG",Mirror: Enchanting Reflections,"['windows', 'mac']",17 stycznia 2019,3.59,69,5,0.9324,0.0676
+1086481,"Symulacje, Strategie",Music - Hearts of Iron IV: Radio Pack,"['windows', 'mac', 'linux']",4 czerwca 2019,14.99,53,25,0.6795,0.3205
+1536700,Rekreacyjne,Hidden Through Time - Road to Rome,"['windows', 'mac']",22 kwietnia 2021,7.19,0,0,0.0,0.0
+215004,Strategie,Victoria II: Interwar Engineer Unit,['windows'],22 kwietnia 2013,4.49,5,3,0.625,0.375
+919640,"Akcja, Niezależne, Symulacje, Strategie",Steel Division 2,['windows'],20 czerwca 2019,44.97,6424,1675,0.7932,0.2068
+774791,"Akcja, Rekreacyjne, Niezależne, Symulacje",Surgeon Simulator 2,['windows'],2 września 2021,9.19,904,1174,0.435,0.565
+783120,Przygodowe,淑女同萌！,['windows'],29 czerwca 2018,30.23,608,32,0.95,0.05
+818960,"Akcja, Niezależne",TAYAL,['windows'],9 października 2018,16.49,71,10,0.8765,0.1235
+820540,"Akcja, Niezależne",Bloodroots,['windows'],12 marca 2021,10.79,208,26,0.8889,0.1111
+837861,"Akcja, Niezależne, RPG",Alien Shooter - The Experiment,['windows'],8 kwietnia 2019,8.35,0,0,0.0,0.0
+896640,"Przygodowe, Niezależne, RPG, Symulacje, Strategie",Dead In Vinland - The Vallhund,"['windows', 'mac', 'linux']",19 września 2018,3.14,12,0,1.0,0.0
+933610,"Niezależne, Symulacje",Euro Truck Simulator 2 - Krone Trailer Pack,"['windows', 'mac', 'linux']",17 września 2018,7.74,733,94,0.8863,0.1137
+933940,Niezależne,假如我是人工智能 Big Brother Is Shaping You,"['windows', 'mac']",12 kwietnia 2019,6.81,632,116,0.8449,0.1551
+946780,"Akcja, Przygodowe, Niezależne",MOMO.EXE 2,"['windows', 'mac', 'linux']",5 października 2018,3.23,129,24,0.8431,0.1569
+958320,"Akcja, Przygodowe, Niezależne, RPG, Strategie",A Front Too Far: Normandy,"['windows', 'mac', 'linux']",20 grudnia 2018,13.75,121,78,0.608,0.392
+959410,"Przygodowe, Niezależne, RPG",The Endless Empty,['windows'],3 listopada 2018,7.24,308,9,0.9716,0.0284
+962630,"Przygodowe, Niezależne",Transient: Extended Edition,['windows'],28 października 2020,13.79,194,96,0.669,0.331
+971070,"Przygodowe, Rekreacyjne",Dark Parables: The Match Girl's Lost Paradise Collector's Edition,['windows'],2 listopada 2018,32.19,22,2,0.9167,0.0833
+976900,"Akcja, Przygodowe, Rekreacyjne, Niezależne, Symulacje",Lumberhill,['windows'],13 czerwca 2021,11.38,122,35,0.7771,0.2229
+1015480,Niezależne,DrumBeats VR,['windows'],20 grudnia 2024,40.79,85,44,0.6589,0.3411
+1032430,"Akcja, Wczesny dostęp",Blood Trail,['windows'],27 marca 2019,71.99,5867,1413,0.8059,0.1941
+1036760,"Niezależne, Symulacje, Strategie","Northgard - Svardilfari, Clan of the Horse","['windows', 'mac', 'linux']",23 kwietnia 2019,0.0,42,6,0.875,0.125
+1038280,"Przygodowe, Rekreacyjne, Niezależne",Nobodies: Murder Cleaner,"['windows', 'mac', 'linux']",30 września 2019,6.39,345,37,0.9031,0.0969
+939790,"RPG, Symulacje, Strategie",Royal Alchemist,"['windows', 'mac', 'linux']",30 kwietnia 2020,43.19,273,21,0.9286,0.0714
+856210,"Akcja, Przygodowe, Niezależne, MMO, RPG",bit Dungeon III,['windows'],3 maja 2019,7.19,110,33,0.7692,0.2308
+868420,"Akcja, Przygodowe",Just Cause™ 4: Deathstalker Scorpion Pack,['windows'],4 grudnia 2018,6.29,0,0,0.0,0.0
+885440,"Animacja i modelowanie, Obróbka dźwięku, Projektowanie i ilustrowanie, Obróbka zdjęć, Narzędzia użytkowe, Obróbka filmów, Wczesny dostęp",Easy Audio Visualization,['windows'],21 lipca 2018,13.49,77,21,0.7857,0.2143
+888850,Akcja,NTBSS: Master Character Training Pack - Jiraiya,['windows'],4 października 2018,7.2,4,4,0.5,0.5
+895600,"Rekreacyjne, Niezależne, RPG",Mojo,['windows'],3 sierpnia 2018,9.44,82,13,0.8632,0.1368
+938220,"Akcja, Rekreacyjne, Wyścigowe",TAPSONIC BOLD,['windows'],29 marca 2019,21.59,851,284,0.7498,0.2502
+938490,"Niezależne, Strategie",Syrian Warfare: Battlefields,['windows'],22 października 2018,12.14,44,1,0.9778,0.0222
+964230,"Akcja, Niezależne, Wyścigowe, Sportowe",FUTURE GPX CYBER FORMULA SIN VIER,['windows'],11 grudnia 2018,107.99,75,21,0.7812,0.2188
+994910,"Rekreacyjne, MMO, Symulacje, Sportowe, Strategie, Free to Play","Poker Master - Texas Hold'em, ruletka, blackjack, bakarat, Omaha, automaty, Teen Patti, mahjong, Landlord, Showhand, Bullfighting, Poker Chiński","['windows', 'mac', 'linux']",23 września 2020,0.0,4460,891,0.8335,0.1665
+996450,"Przygodowe, Niezależne, RPG",7th Sea: A Pirate's Pact,"['windows', 'mac', 'linux']",14 grudnia 2018,14.51,21,4,0.84,0.16
+1054700,"Akcja, Przygodowe, Niezależne, RPG",Back To Ashes,['windows'],20 lutego 2023,13.74,96,33,0.7442,0.2558
+1054990,"Rekreacyjne, Wyścigowe",Race With Ryan,['windows'],1 listopada 2019,17.99,18,14,0.5625,0.4375
+1761570,Akcja,Hunt: Showdown 1896 - Cold Blooded,['windows'],26 października 2021,24.74,0,0,0.0,0.0
+1081870,"Akcja, Niezależne",WarForwards,['windows'],1 sierpnia 2019,17.99,37,10,0.7872,0.2128
+1124080,"Akcja, Niezależne, RPG, Strategie",Brave's Rage,"['windows', 'mac']",1 lutego 2023,16.59,181,45,0.8009,0.1991
+1151930,"Akcja, Rekreacyjne, Niezależne",Buissons,['windows'],2 lutego 2021,5.6,109,4,0.9646,0.0354
+958210,"Animacja i modelowanie, Projektowanie i ilustrowanie, Produkcja gier",Pixelmash,['windows'],5 listopada 2018,53.99,43,19,0.6935,0.3065
+829280,"Akcja, Przygodowe, Rekreacyjne, Niezależne",Kaze and the Wild Masks,['windows'],26 marca 2021,13.59,1831,119,0.939,0.061
+847290,"Przygodowe, Niezależne, RPG",Community College Hero: Knowledge is Power,"['windows', 'mac', 'linux']",17 maja 2018,18.15,30,4,0.8824,0.1176
+848930,Niezależne,Rising Dusk,"['windows', 'mac']",26 lipca 2018,12.5,40,4,0.9091,0.0909
+853380,,,[],,0.0,251,74,0.7723,0.2277
+861090,"Akcja, Przygodowe",ONE PIECE World Seeker Extra Episode 1: Void Mirror Prototype,['windows'],11 lipca 2019,19.5,0,0,0.0,0.0
+861880,Symulacje,Train Simulator: CPRR 4-6-0 Buffalo Steam Loco Add-On,['windows'],4 października 2018,50.39,8,0,1.0,0.0
+905450,Wyścigowe,NASCAR Heat 3,['windows'],7 września 2018,0.0,413,125,0.7677,0.2323
+916060,"Przygodowe, Rekreacyjne",Loca-Love My Cute Roommate,['windows'],25 października 2018,28.79,113,9,0.9262,0.0738
+949290,"Rekreacyjne, Niezależne, Symulacje, Strategie",Winkeltje: The Little Shop,['windows'],22 kwietnia 2022,16.99,1437,186,0.8854,0.1146
+992172,Akcja,DRAGON BALL FighterZ - Goku (GT),['windows'],9 maja 2019,7.99,50,9,0.8475,0.1525
+1012560,"Akcja, Rekreacyjne, Niezależne",Snakeybus,"['windows', 'mac']",10 maja 2019,35.99,2237,147,0.9383,0.0617
+1013910,"Akcja, Przygodowe, Niezależne, RPG",Aron's Adventure,['windows'],7 kwietnia 2021,18.39,153,53,0.7427,0.2573
+1045010,"Akcja, Niezależne, RPG, Symulacje",Russia Roguelike,['windows'],17 czerwca 2020,3.59,66,8,0.8919,0.1081
+1048580,"Rekreacyjne, Niezależne, Wyścigowe, Symulacje, Sportowe, Wczesny dostęp",Terje Haakonsen's Powder VR,['windows'],16 grudnia 2020,71.99,39,17,0.6964,0.3036
+1053250,"Rekreacyjne, Niezależne",TOK HARDCORE,['windows'],11 kwietnia 2019,3.27,143,8,0.947,0.053
+1066430,"Akcja, Przygodowe, Niezależne",Kwaidan,['windows'],31 stycznia 2020,29.99,56,14,0.8,0.2
+1071130,"Przygodowe, Niezależne",The Procession to Calvary,"['windows', 'mac', 'linux']",9 kwietnia 2020,11.99,1228,37,0.9708,0.0292
+1087451,Akcja,NTBSS: Master Character Training Pack - Neji Hyuga,['windows'],24 września 2020,7.2,0,0,0.0,0.0
+1092630,"Akcja, Niezależne",Rogue Glitch Ultra,"['windows', 'mac']",10 marca 2021,7.34,154,15,0.9112,0.0888
+1099170,"Akcja, Niezależne",Battle Planet - Judgement Day,['windows'],17 października 2019,18.39,61,9,0.8714,0.1286
+1112340,"Przygodowe, Niezależne",The Dreadful Whispers,['windows'],5 września 2019,35.99,123,22,0.8483,0.1517
+1112790,"Niezależne, Symulacje, Strategie",Automation Empire,['windows'],20 listopada 2019,71.27,1693,893,0.6547,0.3453
+1189680,"Rekreacyjne, Niezależne",Degraman: Act I. Vincent,"['windows', 'mac', 'linux']",10 grudnia 2021,0.0,163,33,0.8316,0.1684
+1203510,Symulacje,Pinball FX Classic - Williams™ Pinball: Volume 5,['windows'],10 grudnia 2019,25.19,0,0,0.0,0.0
+1232520,"Akcja, Przygodowe, Rekreacyjne, Niezależne",Wish Original Soundtrack,"['windows', 'mac', 'linux']",28 kwietnia 2020,9.44,0,0,0.0,0.0
+1233260,"Akcja, Przygodowe, RPG",FAIRY TAIL,['windows'],29 lipca 2020,70.94,1156,390,0.7477,0.2523
+1241275,Akcja,Monster Hunter World: Iceborne - Zdobienie: biały pluszowy felin,['windows'],11 marca 2020,4.5,0,0,0.0,0.0
+1250250,Akcja,NAMCO MUSEUM ARCHIVES Vol 1,['windows'],17 czerwca 2020,19.75,136,40,0.7727,0.2273
+1273690,"Przygodowe, Niezależne",Ashwalkers,['windows'],15 kwietnia 2021,4.39,89,47,0.6544,0.3456
+1285020,"Rekreacyjne, Niezależne",Flipon,"['windows', 'mac', 'linux']",8 października 2020,3.77,116,10,0.9206,0.0794
+1287530,"Niezależne, Symulacje, Strategie",Lords and Villeins,['windows'],10 listopada 2022,20.99,549,186,0.7469,0.2531
+1310990,"Przygodowe, Niezależne",美少女万华镜 -理与迷宫的少女-,['windows'],20 czerwca 2021,80.99,2617,110,0.9597,0.0403
+1325800,"Rekreacyjne, Niezależne, Strategie",Viticulture Essential Edition,"['windows', 'mac', 'linux']",10 lipca 2020,24.29,168,72,0.7,0.3
+1326000,Symulacje,Sakura Succubus 2,"['windows', 'mac', 'linux']",20 lipca 2020,5.39,270,27,0.9091,0.0909
+1415140,"Rekreacyjne, Niezależne, Wyścigowe",Kandidatos Kart,['windows'],20 października 2020,2.24,658,102,0.8658,0.1342
+1418844,Symulacje,Train Sim World® 2: Cane Creek: Thompson - Potash Route Add-On,['windows'],8 lipca 2021,43.19,0,0,0.0,0.0
+1235763,Symulacje,The Sims™ 4 Pokój dzieciaków Akcesoria,['windows'],18 czerwca 2020,31.43,0,0,0.0,0.0
+1482860,"Przygodowe, Rekreacyjne, Free to Play, Niezależne, Symulacje, Strategie, Wczesny dostęp",Idle Research,"['windows', 'mac', 'linux']",31 lipca 2022,0.0,1613,311,0.8384,0.1616
+1490340,"Przygodowe, Niezależne",We Are OFK,"['windows', 'mac']",18 sierpnia 2022,24.0,259,21,0.925,0.075
+1492070,"Akcja, Przygodowe, Niezależne",Sker Ritual,['windows'],18 kwietnia 2024,28.89,4119,834,0.8316,0.1684
+1501150,"Rekreacyjne, Niezależne, RPG",Pebble Witch,"['windows', 'mac']",25 stycznia 2021,10.11,10,1,0.9091,0.0909
+1523720,"Rekreacyjne, Niezależne, Symulacje",Cook-Out,['windows'],20 kwietnia 2021,28.79,152,18,0.8941,0.1059
+1562700,"Akcja, Przygodowe, Niezależne",SANABI,['windows'],8 listopada 2023,44.19,41472,1168,0.9726,0.0274
+1640760,Rekreacyjne,WORDLAND 2,['windows'],3 czerwca 2021,8.99,20,2,0.9091,0.0909
+1677180,"Rekreacyjne, Niezależne, Symulacje",Neko Hacker Plus,['windows'],20 września 2021,3.37,39,17,0.6964,0.3036
+1700220,"Akcja, Rekreacyjne, Niezależne",东方远空界 ~ Ultimate Vitality of Imagination,['windows'],7 lutego 2022,10.79,76,16,0.8261,0.1739
+1742840,"Rekreacyjne, Niezależne, Strategie",Puff Town,['windows'],29 września 2021,0.0,255,79,0.7635,0.2365
+1797280,"Akcja, Przygodowe, Niezależne, RPG, Symulacje",Chernobylite - Autumn Dread Pack,['windows'],27 października 2021,3.59,0,0,0.0,0.0
+1885690,Symulacje,Virtual Circuit Board,"['windows', 'linux']",6 października 2023,32.39,257,16,0.9414,0.0586
+1906530,"Akcja, Przygodowe, RPG",A Plague Tale: Requiem - Protector Pack DLC,['windows'],17 października 2022,6.69,0,0,0.0,0.0
+1962430,"Przygodowe, RPG, Strategie",Monochrome Mobius: Rights and Wrongs Forgotten,['windows'],16 listopada 2022,107.49,551,131,0.8079,0.1921
+2147630,"Rekreacyjne, Niezależne, Symulacje, Strategie",Monster Roadtrip Playable character - Hazel,"['windows', 'mac', 'linux']",21 października 2022,4.94,0,0,0.0,0.0
+1910790,"Niezależne, RPG, Wczesny dostęp",Lunar Mirror,['windows'],19 stycznia 2023,16.91,824,207,0.7992,0.2008
+1911560,"Przygodowe, Rekreacyjne, Niezależne",Class Escape,['windows'],25 marca 2022,29.37,86,4,0.9556,0.0444
+1940752,Akcja,Monster Hunter Rise - Element pancerza warstwowego łowcy „Dół stroju Relunea”,['windows'],29 czerwca 2022,6.75,0,0,0.0,0.0
+1115580,"Akcja, Rekreacyjne, Niezależne",Grand Brix Shooter,['windows'],29 sierpnia 2019,7.19,55,2,0.9649,0.0351
+1128880,"Przygodowe, Free to Play, Niezależne, Symulacje",The Backrooms Game - Support This Game! 😎👉👉,"['windows', 'linux']",29 lipca 2019,10.99,0,0,0.0,0.0
+1149710,"Akcja, Przygodowe, Niezależne, RPG",Tesla Force,['windows'],19 listopada 2020,27.29,117,34,0.7748,0.2252
+1179450,"Rekreacyjne, Strategie, Free to Play",RISK: Global Domination - Premium Mode,"['windows', 'mac']",19 lutego 2020,33.99,0,0,0.0,0.0
+1185600,"Niezależne, Strategie",神国：创造（The Kingdom of God）,"['windows', 'mac']",16 stycznia 2023,10.79,143,66,0.6842,0.3158
+1202310,"Rekreacyjne, Symulacje",Sakura Succubus,"['windows', 'mac', 'linux']",31 marca 2020,5.39,485,107,0.8193,0.1807
+1203040,Akcja,ONE PIECE: PIRATE WARRIORS 4 The Worst Generation Pack,['windows'],23 września 2020,21.6,0,0,0.0,0.0
+1286280,"Akcja, Przygodowe, Niezależne",Pronty,['windows'],18 listopada 2021,16.24,1015,97,0.9128,0.0872
+1298050,"Przygodowe, Niezależne",Boinihi: The Ki Codex,['windows'],27 maja 2020,22.99,10,1,0.9091,0.0909
+1305310,"Akcja, Niezależne, RPG",Drox Operative 2,"['windows', 'linux']",20 października 2021,36.79,244,31,0.8873,0.1127
+1333410,"Rekreacyjne, MMO, Wyścigowe, Symulacje, Free to Play",Stream Racer,['windows'],14 października 2026,0.0,245,43,0.8507,0.1493
+1343920,"Akcja, Przygodowe, Niezależne",Mighty Fling,['windows'],20 lipca 2020,13.49,51,9,0.85,0.15
+1364034,Symulacje,Train Simulator: Canadian Pacific AC4400CW Loco Add-On,['windows'],8 października 2020,83.74,0,0,0.0,0.0
+1365020,"Wyścigowe, Symulacje, Sportowe",RIDE 4 - Credits Multiplier,['windows'],8 października 2020,3.37,0,0,0.0,0.0
+1370050,"Akcja, Przygodowe",Trek to Yomi,['windows'],5 maja 2022,18.39,1453,561,0.7214,0.2786
+1423090,"Akcja, Przygodowe, Niezależne, RPG, Symulacje, Wczesny dostęp",Monster Collector,['windows'],19 lutego 2021,17.99,16,9,0.64,0.36
+1464980,,"UNREAL LIFE Original Soundtrack ""Sound of the Mind""","['windows', 'mac', 'linux']",22 grudnia 2020,30.59,0,0,0.0,0.0
+1482081,"Akcja, Przygodowe",Persona® 5 Strikers - All-Out Attack Pack,['windows'],22 lutego 2021,8.4,0,0,0.0,0.0
+1198960,"Niezależne, Symulacje",PC Building Simulator - NZXT Workshop,['windows'],23 stycznia 2020,27.5,0,0,0.0,0.0
+73095,"Akcja, RPG",Magicka: Mega Villain Robes,['windows'],24 lipca 2012,4.49,11,1,0.9167,0.0833
+1061610,"Przygodowe, Niezależne, RPG, Strategie",Tenderfoot Tactics,"['windows', 'mac', 'linux']",21 października 2020,27.19,183,43,0.8097,0.1903
+1064460,"Przygodowe, Niezależne",Murder House,['windows'],22 października 2020,26.39,2020,105,0.9506,0.0494
+1066290,"Przygodowe, Rekreacyjne, Niezależne, RPG, Strategie",猎魔者战纪,['windows'],13 maja 2019,2.05,97,25,0.7951,0.2049
+324250,"Niezależne, RPG",Knights of Pen and Paper - Haunted Fall,"['windows', 'mac', 'linux']",6 listopada 2014,11.49,25,9,0.7353,0.2647
+1076160,Symulacje,Command: Modern Operations,['windows'],14 listopada 2019,147.99,1241,218,0.8506,0.1494
+1081510,"Przygodowe, Niezależne",She Sees Red - Interactive Movie,"['windows', 'mac']",11 lipca 2019,7.24,2131,617,0.7755,0.2245
+1090183,Akcja,NTBSS Master Character Training Pack - Kawaki,['windows'],3 lutego 2022,7.2,0,0,0.0,0.0
+1115050,"Akcja, Przygodowe, Niezależne, Symulacje",Will You Snail?,['windows'],9 marca 2022,9.99,2450,70,0.9722,0.0278
+1122700,"Przygodowe, Rekreacyjne, Niezależne",Hindsight,"['windows', 'mac']",4 sierpnia 2022,17.99,123,32,0.7935,0.2065
+1126310,"Przygodowe, Rekreacyjne, Niezależne, RPG, Symulacje",风信楼,"['windows', 'mac', 'linux']",13 października 2021,39.59,3234,200,0.9418,0.0582
+1139110,"Niezależne, Symulacje, Strategie",Rise of Industry: 2130,"['windows', 'mac', 'linux']",24 października 2019,22.99,0,0,0.0,0.0
+1141360,RPG,Dungeon Dreams (Female Protagonist),['windows'],24 grudnia 2019,21.99,34,8,0.8095,0.1905
+1180491,Akcja,Hunt: Showdown 1896 - The Researcher,['windows'],18 grudnia 2019,7.34,0,0,0.0,0.0
+1191580,"Przygodowe, Rekreacyjne, Niezależne, RPG, Symulacje",Nexomon,"['windows', 'mac']",10 lipca 2020,35.99,1569,195,0.8895,0.1105
+1201270,"Przygodowe, Niezależne",A Space for the Unbound,['windows'],19 stycznia 2023,45.99,7110,213,0.9709,0.0291
+1266430,"Niezależne, RPG, Strategie",迷失幻途 Lost In Fantaland,"['windows', 'mac']",26 września 2024,28.04,537,102,0.8404,0.1596
+918110,"Akcja, Niezależne, RPG",Animus - Stand Alone,['windows'],23 lipca 2019,35.99,46,17,0.7302,0.2698
+818610,"Przygodowe, Niezależne, RPG",The Great Gaias,['windows'],22 czerwca 2018,35.99,48,11,0.8136,0.1864
+870690,"Niezależne, Strategie",Galaxy Trucker: Extended Edition,"['windows', 'mac']",7 marca 2019,8.99,193,22,0.8977,0.1023
+887900,"Akcja, Rekreacyjne, Niezależne",egg is broken. heart is too.,"['windows', 'mac']",4 kwietnia 2019,10.99,97,14,0.8739,0.1261
+904370,"Akcja, Przygodowe, Niezależne, MMO, Symulacje, Strategie",Naval Action - Flags,['windows'],29 listopada 2018,28.74,14,1,0.9333,0.0667
+947300,"Niezależne, Strategie",Grim Nights,['windows'],12 października 2018,4.24,1325,181,0.8798,0.1202
+975280,"Akcja, Niezależne, MMO, RPG",Will To Live Online - Supporters pack,['windows'],10 grudnia 2018,28.99,19,6,0.76,0.24
+943380,"Akcja, Rekreacyjne, Niezależne",Timberman VS,"['windows', 'mac']",12 października 2018,2.8,2728,248,0.9167,0.0833
+979400,"Przygodowe, Niezależne",Last Labyrinth,['windows'],12 listopada 2019,81.6,90,29,0.7563,0.2437
+987480,"Przygodowe, Rekreacyjne, Niezależne",花落冬陽 Snowdreams -lost in winter-,['windows'],9 marca 2022,38.99,147,6,0.9608,0.0392
+1007520,,,[],,0.0,85,5,0.9444,0.0556
+1027120,"Niezależne, RPG, Strategie, Wczesny dostęp",Bravery Network Online,"['windows', 'mac']",16 lutego 2021,89.99,106,28,0.791,0.209
+1062830,"Akcja, Rekreacyjne, Niezależne, Symulacje, Strategie",Embr,['windows'],23 września 2021,10.79,1240,184,0.8708,0.1292
+1093330,Niezależne,Conscious Existence - A Journey Within,['windows'],15 czerwca 2019,4.59,549,75,0.8798,0.1202
+1093800,"Rekreacyjne, Niezależne, Wyścigowe, Symulacje, Wczesny dostęp",Zeke's Peak,['windows'],11 października 2019,32.99,18,3,0.8571,0.1429
+1102380,"Symulacje, Strategie",Order of Battle: Red Star,"['windows', 'mac']",8 sierpnia 2019,33.99,0,0,0.0,0.0
+368180,"Akcja, Rekreacyjne, Niezależne, Wyścigowe, Symulacje",Polyball,"['windows', 'mac', 'linux']",1 grudnia 2017,17.99,95,31,0.754,0.246
+384360,"Rekreacyjne, Niezależne",Fingered,['windows'],18 sierpnia 2015,8.45,737,248,0.7482,0.2518
+399780,"Przygodowe, Niezależne",Expand,"['windows', 'mac', 'linux']",30 września 2015,21.99,109,10,0.916,0.084
+400940,"Akcja, Przygodowe, Niezależne",Budget Cuts,['windows'],14 czerwca 2018,61.19,1345,313,0.8112,0.1888
+403410,Akcja,ARCADE GAME SERIES: Ms. PAC-MAN,['windows'],19 kwietnia 2016,7.24,345,33,0.9127,0.0873
+421040,"Rekreacyjne, Niezależne, Symulacje",Plantera,['windows'],28 stycznia 2016,2.69,4018,515,0.8864,0.1136
+428690,"Przygodowe, Rekreacyjne, Niezależne, Symulacje, Strategie",Youtubers Life,"['windows', 'mac', 'linux']",2 lutego 2017,42.49,10684,3061,0.7773,0.2227
+439750,"Niezależne, RPG",The Lost Heir 2: Forging a Kingdom,"['windows', 'mac', 'linux']",29 stycznia 2016,18.15,26,9,0.7429,0.2571
+1291790,"Akcja, Niezależne, Strategie",Lakeview Cabin 2,"['windows', 'mac']",19 października 2023,6.39,529,23,0.9583,0.0417
+440650,"Niezależne, Symulacje, Strategie",Niche - a genetics survival game,"['windows', 'mac', 'linux']",21 września 2017,16.59,3862,501,0.8852,0.1148
+456180,"Akcja, Przygodowe, Niezależne",The American Dream,['windows'],14 marca 2018,13.59,73,39,0.6518,0.3482
+461950,"Przygodowe, Niezależne, Symulacje",Beat Cop,"['windows', 'mac', 'linux']",30 marca 2017,4.99,3991,888,0.818,0.182
+462680,"Rekreacyjne, Niezależne, Symulacje, Strategie",BalanCity,"['windows', 'mac', 'linux']",21 września 2016,28.99,572,109,0.8399,0.1601
+485490,"Akcja, Przygodowe, Rekreacyjne, Niezależne, RPG, Symulacje",Dungeon Journey,['windows'],3 czerwca 2016,3.14,173,48,0.7828,0.2172
+492530,"Niezależne, Strategie",The Dark Legions,['windows'],9 lipca 2016,7.19,132,22,0.8571,0.1429
+499520,Przygodowe,The Turing Test,['windows'],30 sierpnia 2016,57.49,5487,771,0.8768,0.1232
+539670,"Przygodowe, Rekreacyjne, Niezależne",Sakura Nova,"['windows', 'linux']",20 października 2016,8.09,205,29,0.8761,0.1239
+1102130,"Przygodowe, Rekreacyjne, Niezależne",Florence,"['windows', 'mac']",13 lutego 2020,4.79,14095,1031,0.9318,0.0682
+1152320,RPG,Atelier Shallie: Alchemists of the Dusk Sea DX,['windows'],14 stycznia 2020,57.19,235,31,0.8835,0.1165
+1152420,"Projektowanie i ilustrowanie, Narzędzia użytkowe",Heraldry Studio,['windows'],24 lutego 2024,68.99,43,8,0.8431,0.1569
+1174720,"Akcja, Niezależne, Symulacje, Strategie",SwarmZ,['windows'],29 listopada 2019,3.59,270,134,0.6683,0.3317
+1175460,"Akcja, Przygodowe, Niezależne, RPG",Revita,['windows'],21 kwietnia 2022,9.14,1454,294,0.8318,0.1682
+1181840,"Przygodowe, Niezależne, RPG",HIVESWAP: ACT 2,"['windows', 'mac', 'linux']",25 listopada 2020,8.09,913,133,0.8728,0.1272
+1215110,"Akcja, Przygodowe, RPG",Azur Lane Crosswave - Deluxe Pack,['windows'],13 lutego 2020,8.69,0,0,0.0,0.0
+1222400,"Przygodowe, Rekreacyjne, Niezależne, RPG",The Soul Stone War,"['windows', 'mac', 'linux']",5 marca 2020,22.93,72,34,0.6792,0.3208
+1272930,"Akcja, Przygodowe, Niezależne, MMO, RPG",Rem Supporters Pack,"['windows', 'linux']",5 marca 2021,13.79,0,0,0.0,0.0
+1287030,Akcja,Bubble Bobble 4 Friends: The Baron's Workshop,['windows'],30 września 2021,55.49,90,50,0.6429,0.3571
+924150,"Rekreacyjne, Niezależne, Symulacje",Farm Together - Ginger Pack,"['windows', 'mac', 'linux']",6 grudnia 2018,6.11,13,4,0.7647,0.2353
+1296980,"Przygodowe, Niezależne",Forgotten Fields,"['windows', 'mac', 'linux']",14 kwietnia 2021,4.69,52,22,0.7027,0.2973
+1384940,Przygodowe,Egression,['windows'],12 października 2022,28.79,120,6,0.9524,0.0476
+1472192,"Akcja, Rekreacyjne, Sportowe",DJMAX RESPECT V - Tok! Tok! Tok! Gear Pack,['windows'],9 grudnia 2020,7.19,0,0,0.0,0.0
+1477920,Przygodowe,Night Book,"['windows', 'mac']",27 lipca 2021,11.55,360,175,0.6729,0.3271
+1481490,"Akcja, Przygodowe, MMO, RPG",Hood: Outlaws & Legends - Forest Lords Pack,['windows'],10 maja 2021,0.0,0,0,0.0,0.0
+1503530,"Akcja, Przygodowe, Rekreacyjne, Niezależne, Wyścigowe",Minit Fun Racer,['windows'],18 lutego 2021,9.03,247,7,0.9724,0.0276
+1512390,"Przygodowe, Niezależne",The Whispering Valley | La vallée qui murmure,"['windows', 'mac']",30 listopada 2022,5.49,152,23,0.8686,0.1314
+578320,"Przygodowe, Rekreacyjne",Dark Parables: Jack and the Sky Kingdom Collector's Edition,['windows'],13 stycznia 2017,32.19,32,1,0.9697,0.0303
+596000,"Przygodowe, Niezależne",The Shattering,['windows'],21 kwietnia 2020,7.91,244,44,0.8472,0.1528
+618970,"Akcja, Przygodowe",Outcast - Second Contact,['windows'],14 listopada 2017,5.39,619,129,0.8275,0.1725
+676630,"Przygodowe, Niezależne",Attentat 1942,"['windows', 'mac', 'linux']",31 października 2017,3.19,422,36,0.9214,0.0786
+687540,"Akcja, Przygodowe, Rekreacyjne, Niezależne",Tasty Planet,"['windows', 'mac']",2 listopada 2017,16.56,427,80,0.8422,0.1578
+701870,"Niezależne, Symulacje, Strategie",Swarm Queen,['windows'],19 grudnia 2017,15.59,365,22,0.9432,0.0568
+723790,"Akcja, Przygodowe, Niezależne, Symulacje, Strategie, Free to Play",The Pirate: Plague of the Dead,"['windows', 'mac', 'linux']",13 października 2017,0.0,501,144,0.7767,0.2233
+760650,"Przygodowe, Niezależne, RPG, Symulacje, Strategie",Hammerting,['windows'],16 listopada 2021,17.99,998,739,0.5746,0.4254
+761821,"Akcja, Przygodowe",Far Cry® 5 - Hours of Darkness,['windows'],5 czerwca 2018,7.48,0,0,0.0,0.0
+837860,"Akcja, Niezależne, RPG",Alien Shooter - Fight for Life,['windows'],29 marca 2019,8.35,0,0,0.0,0.0
+873880,"Symulacje, Strategie",Railway Empire - The Great Lakes,"['windows', 'linux']",17 sierpnia 2018,13.04,42,7,0.8571,0.1429
+881680,Narzędzia użytkowe,Mouse Enhancer Pro,['windows'],12 lipca 2018,25.19,108,19,0.8504,0.1496
+888701,"Przygodowe, Rekreacyjne, Niezależne",Varenje - Full Game DLC,"['windows', 'mac', 'linux']",3 lipca 2018,2.87,28,5,0.8485,0.1515
+894270,"Przemoc, Akcja, Rekreacyjne, Niezależne, Strategie",Beware of Trains,['windows'],22 stycznia 2019,39.99,51,11,0.8226,0.1774
+552520,"Akcja, Przygodowe",Far Cry® 5,['windows'],26 marca 2018,37.48,142637,33271,0.8109,0.1891
+981020,"Akcja, Przygodowe, Niezależne",Clea,"['windows', 'mac', 'linux']",10 lipca 2019,35.69,363,10,0.9732,0.0268
+1238520,Niezależne,Dandelions in the Sky,"['windows', 'mac', 'linux']",21 lipca 2020,17.99,140,19,0.8805,0.1195
+1483100,"Akcja, Przygodowe, Niezależne",One More Dungeon 2,['windows'],19 września 2022,20.39,119,26,0.8207,0.1793
+1491780,Akcja,Bloody Paws Unleashed,['windows'],14 października 2022,17.99,26,4,0.8667,0.1333
+1524400,"Niezależne, Symulacje",Ragdoll: Fall Simulator,['windows'],23 lipca 2021,3.23,63,19,0.7683,0.2317
+1532460,"Akcja, Przygodowe, Niezależne",The Fridge is Red,['windows'],27 września 2022,13.59,73,69,0.5141,0.4859
+1543380,Symulacje,I Fetch Rocks,['windows'],1 sierpnia 2025,43.49,104,8,0.9286,0.0714
+1564090,"Przygodowe, Rekreacyjne, Niezależne",Landlord of the Woods,"['windows', 'mac']",17 marca 2021,2.24,1266,37,0.9716,0.0284
+1567200,"Akcja, MMO, Symulacje",The Wolf,"['windows', 'mac']",25 października 2021,35.99,128,59,0.6845,0.3155
+1572040,"Przygodowe, Niezależne",Through The Fragmentation,['windows'],13 maja 2021,22.99,214,7,0.9683,0.0317
+1594400,"Akcja, Przygodowe, Rekreacyjne, Niezależne, RPG, Symulacje",GAI Stops Auto: Right Version Simulator,['windows'],4 czerwca 2021,3.37,248,42,0.8552,0.1448
+1617270,"Przygodowe, Niezależne, MMO",The Faraway Land,['windows'],4 stycznia 2024,13.79,65,15,0.8125,0.1875
+1662480,"Akcja, Przygodowe, Niezależne",Nuclear Blaze,"['windows', 'linux']",18 października 2021,9.19,755,30,0.9618,0.0382
+1739300,"Akcja, Rekreacyjne, Niezależne",Smack Studio,['windows'],31 lipca 2024,43.19,462,77,0.8571,0.1429
+1743380,"Niezależne, RPG",SCP: Doki Doki Anomaly,['windows'],7 października 2021,7.69,77,7,0.9167,0.0833
+1763920,,Impostor Factory Soundtrack,"['windows', 'mac', 'linux']",30 września 2021,4.59,0,0,0.0,0.0
+1764820,"Akcja, Rekreacyjne, Niezależne, Wczesny dostęp",PYRMD,['windows'],12 grudnia 2022,0.0,9,6,0.6,0.4
+237050,"Akcja, Niezależne, Strategie",Sanctum 2: Ruins of Brightholme,"['windows', 'mac', 'linux']",5 września 2013,4.39,15,6,0.7143,0.2857
+1171370,"Przygodowe, Rekreacyjne, Niezależne, Free to Play",The Supper,['windows'],28 stycznia 2020,0.0,4434,68,0.9849,0.0151

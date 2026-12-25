@@ -7,7 +7,7 @@ import pandas as pd
 class Database:
     ALLOWED_TABLES = {"games", "users", "recommendation", "user_profiles"}
 
-    def __init__(self, name: str = "testowa", path: str = "../database"):
+    def __init__(self, name: str = "final", path: str = "../database"):
         self.name = name
         self.path = Path(path)
         self.path.mkdir(parents=True, exist_ok=True)
@@ -22,6 +22,7 @@ class Database:
                 CREATE TABLE IF NOT EXISTS games (
                     app_id INTEGER PRIMARY KEY, 
                     name TEXT NOT NULL,
+                    genre TEXT NOT NULL, 
                     platforms TEXT NOT NULL, 
                     release_date DATETIME NOT NULL, 
                     price_pln REAL NOT NULL,
@@ -125,7 +126,7 @@ def read_file(pathfile: Path, db_manager: Database, table_name: str):
 
 
 if __name__ == "__main__":
-    path = "../dataset/steam_data"
+    path = "../database/final_data_set"
     files = get_files(path)
     database_manager = Database()
     for file in files:

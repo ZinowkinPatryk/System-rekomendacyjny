@@ -2,12 +2,13 @@ import json
 import numpy as np
 import pandas as pd
 
+
 class UserProfileBuilder:
     def __init__(self, db, games_df, tfidf_matrix):
         self.db = db
         self.games_df = games_df
         self.tfidf_matrix = tfidf_matrix
-        self.app_id_to_idx ={
+        self.app_id_to_idx = {
             int(row["app_id"]): idx
             for idx, row in games_df.iterrows()
             if pd.notnull(row.get("app_id"))
